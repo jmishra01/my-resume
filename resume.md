@@ -1,11 +1,9 @@
 ---
 name: Jitendra Mishra
 phone: +91-7987328263
-
 links:
-  - EMail: jitendra29mishra@gmail.com
-  - GitHub: https://github.com/jmishra01
-  - LinkedIn: https://linkedin.com/mishrajitendra
+   - Email: jitendra29mishra@gmail.com
+   - LinkedIn: https://linkedin.com/mishrajitendra
 theme: modern
 ---
 
@@ -54,6 +52,8 @@ Technical Architect and Senior Software Engineer with 9 years of experience turn
 - Designed a database-agnostic SQL engine with row-level security, and a Smart Join Engine that finds efficient join paths across complex enterprise schemas.
 - Established scalable microservice architecture, observability, and performance practices, reducing query latency by more than 50%.
 
+**Tech:** NLTK, Spacy, MongoDB, Vertica
+
 ## Open Source
 
 ### [Swiftlet](https://github.com/jmishra01/Swiftlet) | Creator
@@ -61,7 +61,12 @@ Technical Architect and Senior Software Engineer with 9 years of experience turn
 High-performance text parsing library in Rust and Python, available on [crates.io](https://crates.io/crates/swiftlet) and [PyPI](https://pypi.org/project/swiftlet).
 
 - Built the parsing engine in Rust and a Python wrapper for cross-language use.
-- Reached 10K downloads of the Python package.
+- Reached **10K downloads** of the Python package.
+
+### [mdresume](https://github.com/jmishra01/mdresume) | Creator
+Turn a Markdown file into a well-structured PDF and HTML resume, styled with CSS
+- Available in [PyPi](https://pypi.org/project/mdresume-cli/).
+- Github page to create resume or edit it live [link](https://jmishra01.github.io/mdresume/).
 
 ### Frappe and Lark | Contributor
 
