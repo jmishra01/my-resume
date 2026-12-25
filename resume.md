@@ -1,17 +1,13 @@
 ---
 name: Jitendra Mishra
-title: Technical Architect | Senior Software Engineer
-# Add your details, then remove the "# " at the start of each line:
-# email: 
-# phone: 
-location: Bengaluru, India
+phone: +91-7987328263
+
 links:
+  - EMail: jitendra29mishra@gmail.com
   - GitHub: https://github.com/jmishra01
-  # - LinkedIn: 
+  - LinkedIn: https://linkedin.com/mishrajitendra
 theme: modern
 ---
-
-## Summary
 
 Technical Architect and Senior Software Engineer with 9 years of experience turning complex ideas into enterprise AI platforms. Sets technical direction, drives architecture decisions, and brings platform, backend, and AI teams together to deliver, while mentoring engineers along the way. Hands-on builder in Python, Rust, Kafka, and Kubernetes, with work spanning multi-provider LLM frameworks, RAG pipelines, event-driven systems with 2–3x higher throughput, and analytics platforms with over 50% lower query latency. Creator of Swiftlet, an open-source Rust and Python parsing library with 10K downloads, and contributor to Frappe and Lark.
 
