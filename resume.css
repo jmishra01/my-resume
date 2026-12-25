@@ -1,0 +1,25 @@
+/* Your own styles. They load last, so they win over the theme. */
+
+:root {
+  --accent: #1f4e79;
+  --font-size: 9.6pt;
+  --line-height: 1.37;
+  --section-gap: 11pt;
+  --entry-gap: 8pt;
+  --item-gap: 1.5pt;
+}
+
+@page { size: A4; margin: 12mm 15mm; }
+
+/* A thin rule under each heading makes the sections easy to scan. */
+.section-title {
+  font-size: 1.2em;
+  border-bottom: 0.6pt solid var(--rule);
+  padding-bottom: 2pt;
+}
+
+/* Skills read as a compact list, without bullet marks. */
+.section-technical-skills ul { list-style: none; padding-left: 0; }
+
+/* The "Tech:" line under each job. */
+.section-experience .entry-body > p { color: var(--muted); font-size: 0.95em; }
